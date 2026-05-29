@@ -1,5 +1,5 @@
 ---
-base_image: ubuntu:noble
+base_image: ubuntu:26.04
 
 labels:
   maintainer: "Maciej Rachuna <rachuna.maciej@gmail.com>"
@@ -11,7 +11,9 @@ env:
   TF_IN_AUTOMATION: "true"
   LANG: C.UTF-8
 
-before_build_commands: []
+before_build_commands:
+  ## removal of default user 'ubuntu'
+  - chmod +x bin/removal_default_user
 
 custom_repos: []
 
@@ -33,6 +35,7 @@ packages:
   - yq
 
 extra_commands:
+  - ./tmp/removal_default_user
   - pip install --no-cache-dir --break-system-packages yamllint
   - python --version
   - yamllint --version
@@ -41,7 +44,9 @@ extra_commands:
   - git --version
   - jq --version
 
-copy: []
+copy:
+  - source: bin/removal_default_user
+    destination: /tmp/removal_default_user
 
 user:
   name: nonroot

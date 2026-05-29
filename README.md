@@ -1,24 +1,13 @@
 # <img src=".gitlab/python.png" alt="python" height="30"/> python
 
+::include{file=.gitlab/badges.md}
+
 Obraz kontenerowy z Python.
 
----
+## Patch Management
 
-## Contributions
-
-Jeśli masz pomysły na ulepszenia, zgłoś problemy, rozwidl repozytorium lub utwórz Merge Request. Wszystkie wkłady są mile widziane!
-[Contributions](CONTRIBUTING.md)
+Zbudowano w dniu: 2026-05-29
 
 ---
 
-## License
-
-[Licencja](LICENSE) oparta na zasadach Creative Commons BY-NC-SA 4.0, dostosowana do potrzeb projektu.
-
----
-
-## Author Information
-
-| ![Maciej Rachuna](https://gitlab.com/uploads/-/system/user/avatar/8161705/avatar.png?width=50) |
-|------------------------------------------------------------------------------------------------|
-| [Maciej Rachuna](https://gitlab.commrachuna)                                                   |
+::include{file=.gitlab/footer.md}
