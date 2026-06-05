@@ -12,8 +12,8 @@ env:
   LANG: C.UTF-8
 
 before_build_commands:
-  ## removal of default user 'ubuntu'
-  - chmod +x bin/removal_default_user
+  ## add execute permissions to scripts
+  - chmod +x bin/*
 
 custom_repos: []
 
@@ -34,19 +34,12 @@ packages:
   - shellcheck
   - yq
 
-extra_commands:
-  - ./tmp/removal_default_user
-  - pip install --no-cache-dir --break-system-packages yamllint
-  - python --version
-  - yamllint --version
-  - yq --version
-  - shellcheck --version
-  - git --version
-  - jq --version
-
 copy:
-  - source: bin/removal_default_user
-    destination: /tmp/removal_default_user
+  - source: bin
+    destination: /tmp/bin
+
+extra_commands:
+  - find /tmp/bin -maxdepth 1 -type f -executable -exec {} \;
 
 user:
   name: nonroot
