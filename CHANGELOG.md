@@ -1,3 +1,11 @@
+# CHANGELOG
+
+## [1.2.1](https://gitlab.com/dev.rachuna/artifacts/containers/python/compare/1.2.0...1.2.1) (2026-06-15)
+
+### 🐛 Bug Fixes 🐛
+
+* Patch management 2026-06-15 ([6ed8636](https://gitlab.com/dev.rachuna/artifacts/containers/python/commit/6ed8636478d995aeff079f254d11bd43da5083e5))
+
 ## [1.2.0](https://gitlab.com/dev.rachuna/artifacts/containers/python/compare/1.1.0...1.2.0) (2026-06-05)
 
 ### ✨ Features ✨
